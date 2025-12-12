@@ -1,0 +1,32 @@
+{
+  "name": "effect_restapi",
+  "version": "1.0.0",
+  "description": "REST API using Effect library and TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "effect",
+    "typescript",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@effect/platform": "^0.93.7",
+    "@effect/platform-node": "^0.103.0",
+    "@effect/schema": "^0.75.5",
+    "@types/node": "^25.0.1",
+    "effect": "^3.19.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}
